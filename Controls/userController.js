@@ -97,7 +97,7 @@ export function isCustomer(req){
     if (req.user ==null){
         return false;
     }
-    if(req.user.role != 'user'){
+    if(req.user.role != 'customer'){
         return false
     }
 
